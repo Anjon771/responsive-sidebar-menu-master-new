@@ -1,6 +1,6 @@
 # On The Side
 
-a restaurant that only takes side dishes seriously It works on phones and computers.
+A restaurant that takes side dishes seriously. It works on phones and computers.
 
 Redesigned by [Anjon](https://github.com/Anjon771).
 
