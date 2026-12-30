@@ -1,78 +1,59 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<head>
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>On The Side | The potato came first</title>
+<meta name="description" content="A page for side dishes. One steak has a plate for itself, and then as you scroll the potatoes, peas and carrots arrive.">
+<link rel="icon" href="img/pot.webp">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">On The Side</a>
+  <nav aria-label="Main"><a href="#make">The plate</a><a href="#menu">Sides</a><a href="#about">Chef Nan</a><a href="#find">Space</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<h1><span><i>The potato</i></span> <span><i>came first</i></span></h1>
+  <div class="pl"><svg viewBox="-250 -250 500 500" role="img" aria-label="A plate from above, full of side dishes, with a steak falling off"><g class="sp"><circle r="236" fill="#d9c9e6"/><circle r="230" fill="#fff"/><circle r="164" fill="none" stroke="#efe6f5" stroke-width="9"/></g><g class="sk"><g transform="translate(-196 150) rotate(-24)"><path d="M-96-30Q-100-96-30-92Q40-100 90-50Q124-4 88 46Q50 86-16 74Q-60 72-74 30Q-94 10-96-30Z" fill="#8c3a26"/><path d="M-80-28Q-82-80-28-78Q38-84 80-42Q104-6 76 36Q44 70-14 60Q-50 58-62 24Q-78 6-80-28Z" fill="#c4583b"/><path d="M-50-50Q-20-66 0-46T44-34Q30-14 6-22T-40-24Q-58-34-50-50Z" fill="#ffe3cf"/><path d="M-30 20L20 4M-10 42L46 24" stroke="#8c3a26" stroke-width="8" stroke-linecap="round"/></g></g><g transform="translate(-60 -110)"><g transform="scale(1.3)"><ellipse rx="52" ry="38" fill="#e8b04a"/><ellipse rx="44" ry="30" cy="-3" fill="#ffd577"/><path d="M-20-14Q0-24 20-12M-16 6H14" stroke="#e8b04a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-6-20l14-6 6 12-14 6z" fill="#fff6c9"/></g></g><g transform="translate(60 -150) rotate(24) scale(1.2)"><ellipse rx="52" ry="38" fill="#e8b04a"/><ellipse rx="44" ry="30" cy="-3" fill="#ffd577"/><path d="M-20-14Q0-24 20-12M-16 6H14" stroke="#e8b04a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-6-20l14-6 6 12-14 6z" fill="#fff6c9"/></g><g transform="translate(10 -50) rotate(-14) scale(1.3)"><ellipse rx="52" ry="38" fill="#e8b04a"/><ellipse rx="44" ry="30" cy="-3" fill="#ffd577"/><path d="M-20-14Q0-24 20-12M-16 6H14" stroke="#e8b04a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-6-20l14-6 6 12-14 6z" fill="#fff6c9"/></g><g transform="translate(120 90) scale(1.5)"><circle cx="-46" cy="-24" r="11" fill="#7cc03a"/><circle cx="-28" cy="-24" r="11" fill="#94d64c"/><circle cx="-10" cy="-24" r="11" fill="#7cc03a"/><circle cx="8" cy="-24" r="11" fill="#94d64c"/><circle cx="26" cy="-24" r="11" fill="#7cc03a"/><circle cx="44" cy="-24" r="11" fill="#94d64c"/><circle cx="-37" cy="-7" r="11" fill="#7cc03a"/><circle cx="-19" cy="-7" r="11" fill="#94d64c"/><circle cx="-1" cy="-7" r="11" fill="#7cc03a"/><circle cx="17" cy="-7" r="11" fill="#94d64c"/><circle cx="35" cy="-7" r="11" fill="#7cc03a"/><circle cx="53" cy="-7" r="11" fill="#94d64c"/><circle cx="-46" cy="10" r="11" fill="#7cc03a"/><circle cx="-28" cy="10" r="11" fill="#94d64c"/><circle cx="-10" cy="10" r="11" fill="#7cc03a"/><circle cx="8" cy="10" r="11" fill="#94d64c"/><circle cx="26" cy="10" r="11" fill="#7cc03a"/><circle cx="44" cy="10" r="11" fill="#94d64c"/></g><g transform="translate(140 -50) scale(1.2) rotate(18)"><path d="M-34-34Q-26-46 -18-34L-26 44Z" fill="#ff8a2a"/><path d="M-26-40l-6-18M-26-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/><path d="M-18-34Q-10-46 -2-34L-10 44Z" fill="#ff8a2a"/><path d="M-10-40l-6-18M-10-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/><path d="M-2-34Q6-46 14-34L6 44Z" fill="#ff8a2a"/><path d="M6-40l-6-18M6-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/><path d="M14-34Q22-46 30-34L22 44Z" fill="#ff8a2a"/><path d="M22-40l-6-18M22-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/></g><g transform="translate(-20 60)"><path d="M-60-10Q-60-50-10-46Q30-60 56-26Q78 10 40 34Q0 56-34 38Q-64 26-60-10Z" fill="#e23440"/><path d="M-30-14Q0-30 28-12" stroke="#ff8088" stroke-width="9" fill="none" stroke-linecap="round"/></g><g transform="translate(0 150) scale(1.1)"><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(-30 0) rotate(20)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffe07a" transform="translate(-10 6) rotate(-30)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(8 -6) rotate(60)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffe07a" transform="translate(24 4) rotate(-12)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(-4 -10) rotate(86)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffe07a" transform="translate(34 8) rotate(38)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(-20 14) rotate(-66)"/></g></svg></div>
+  <div class="say"><p>We make only the things next to the thing. They are the best part.</p><a class="btn" href="#menu">Pass the potatoes</a></div>
+</div></section>
 
-        <!-- ===== BOX ICONS ===== -->
-        <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><svg viewBox="0 0 600 600"><defs><clipPath id="oc"><rect width="600" height="600" rx="40"/></clipPath><pattern id="tc" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#fff"/><path d="M0 0H40V80H0Z" fill="#c22a7a" opacity=".5"/><path d="M0 0H80V40H0Z" fill="#c22a7a" opacity=".5"/></pattern></defs><g clip-path="url(#oc)"><rect width="600" height="600" fill="url(#tc)"/><path d="M40 170V440M24 170V220Q24 240 40 240T56 220V170" stroke="#8f84a3" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M556 170V440" stroke="#8f84a3" stroke-width="10" stroke-linecap="round"/><path d="M556 170Q584 200 574 300H556Z" fill="#8f84a3"/><g transform="translate(300 296)"><circle r="236" fill="#d9c9e6"/><circle r="230" fill="#fff"/><circle r="164" fill="none" stroke="#efe6f5" stroke-width="9"/></g><g id="ds"><g id="d0"><g transform="scale(1.25)"><ellipse rx="52" ry="38" fill="#e8b04a"/><ellipse rx="44" ry="30" cy="-3" fill="#ffd577"/><path d="M-20-14Q0-24 20-12M-16 6H14" stroke="#e8b04a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-6-20l14-6 6 12-14 6z" fill="#fff6c9"/></g></g><g id="d1"><g transform="rotate(24) scale(1.2)"><ellipse rx="52" ry="38" fill="#e8b04a"/><ellipse rx="44" ry="30" cy="-3" fill="#ffd577"/><path d="M-20-14Q0-24 20-12M-16 6H14" stroke="#e8b04a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-6-20l14-6 6 12-14 6z" fill="#fff6c9"/></g></g><g id="d2"><g transform="rotate(-20) scale(1.25)"><ellipse rx="52" ry="38" fill="#e8b04a"/><ellipse rx="44" ry="30" cy="-3" fill="#ffd577"/><path d="M-20-14Q0-24 20-12M-16 6H14" stroke="#e8b04a" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M-6-20l14-6 6 12-14 6z" fill="#fff6c9"/></g></g><g id="d3"><g transform="scale(1.45)"><circle cx="-46" cy="-24" r="11" fill="#7cc03a"/><circle cx="-28" cy="-24" r="11" fill="#94d64c"/><circle cx="-10" cy="-24" r="11" fill="#7cc03a"/><circle cx="8" cy="-24" r="11" fill="#94d64c"/><circle cx="26" cy="-24" r="11" fill="#7cc03a"/><circle cx="44" cy="-24" r="11" fill="#94d64c"/><circle cx="-37" cy="-7" r="11" fill="#7cc03a"/><circle cx="-19" cy="-7" r="11" fill="#94d64c"/><circle cx="-1" cy="-7" r="11" fill="#7cc03a"/><circle cx="17" cy="-7" r="11" fill="#94d64c"/><circle cx="35" cy="-7" r="11" fill="#7cc03a"/><circle cx="53" cy="-7" r="11" fill="#94d64c"/><circle cx="-46" cy="10" r="11" fill="#7cc03a"/><circle cx="-28" cy="10" r="11" fill="#94d64c"/><circle cx="-10" cy="10" r="11" fill="#7cc03a"/><circle cx="8" cy="10" r="11" fill="#94d64c"/><circle cx="26" cy="10" r="11" fill="#7cc03a"/><circle cx="44" cy="10" r="11" fill="#94d64c"/></g></g><g id="d4"><g transform="scale(1.25) rotate(14)"><path d="M-34-34Q-26-46 -18-34L-26 44Z" fill="#ff8a2a"/><path d="M-26-40l-6-18M-26-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/><path d="M-18-34Q-10-46 -2-34L-10 44Z" fill="#ff8a2a"/><path d="M-10-40l-6-18M-10-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/><path d="M-2-34Q6-46 14-34L6 44Z" fill="#ff8a2a"/><path d="M6-40l-6-18M6-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/><path d="M14-34Q22-46 30-34L22 44Z" fill="#ff8a2a"/><path d="M22-40l-6-18M22-40l6-18" stroke="#5a9a22" stroke-width="5" stroke-linecap="round"/></g></g><g id="d5"><path d="M-60-10Q-60-50-10-46Q30-60 56-26Q78 10 40 34Q0 56-34 38Q-64 26-60-10Z" fill="#e23440"/><path d="M-30-14Q0-30 28-12" stroke="#ff8088" stroke-width="9" fill="none" stroke-linecap="round"/></g><g id="d6"><g transform="scale(1.2)"><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(-30 0) rotate(20)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffe07a" transform="translate(-10 6) rotate(-30)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(8 -6) rotate(60)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffe07a" transform="translate(24 4) rotate(-12)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(-4 -10) rotate(86)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffe07a" transform="translate(34 8) rotate(38)"/><rect x="-7" y="-50" width="15" height="100" rx="4" fill="#ffcf3f" transform="translate(-20 14) rotate(-66)"/></g></g></g><g id="sk"><path d="M-96-30Q-100-96-30-92Q40-100 90-50Q124-4 88 46Q50 86-16 74Q-60 72-74 30Q-94 10-96-30Z" fill="#8c3a26"/><path d="M-80-28Q-82-80-28-78Q38-84 80-42Q104-6 76 36Q44 70-14 60Q-50 58-62 24Q-78 6-80-28Z" fill="#c4583b"/><path d="M-50-50Q-20-66 0-46T44-34Q30-14 6-22T-40-24Q-58-34-50-50Z" fill="#ffe3cf"/><path d="M-30 20L20 4M-10 42L46 24" stroke="#8c3a26" stroke-width="8" stroke-linecap="round"/></g><g id="dg"><path d="M-110 120Q-120-10-60-40Q0-74 60-40Q120-10 110 120Z" fill="#c98a4b"/><path d="M-60-36Q-120-60-130 20Q-120 50-90 30ZM60-36Q120-60 130 20Q120 50 90 30Z" fill="#7a4a22"/><circle cx="-34" cy="4" r="9" fill="#2b1038"/><circle cx="34" cy="4" r="9" fill="#2b1038"/><ellipse cy="-34" rx="24" ry="17" fill="#2b1038"/></g></g></svg></div>
+  <div><h2>Is there space?</h2><ol id="steps">
+    <li><h3>One steak</h3><p>A whole plate for itself. Very proud. Very alone.</p></li>
+    <li><h3>Some potatoes</h3><p>Only three. They like to sit close.</p></li>
+    <li><h3>A few more things</h3><p>Peas, carrots, chips, sauce. Can you move a bit?</p></li>
+    <li><h3>Now it is a dinner</h3><p>The steak had to go. The dog understands.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <!-- ===== CSS ===== -->
-        <link rel="stylesheet" href="assets/css/styles.css">
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">The sides</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-        <title>Sidebar menu responsive</title>
-    </head>
-    <body id="body-pd">
-        <header class="header" id="header">
-            <div class="header__toggle">
-                <i class='bx bx-menu' id="header-toggle"></i>
-            </div>
-
-            <div class="header__img">
-                <img src="assets/img/perfil.jpg" alt="">
-            </div>
-        </header>
-
-        <div class="l-navbar" id="nav-bar">
-            <nav class="nav">
-                <div>
-                    <a href="#" class="nav__logo">
-                        <i class='bx bx-layer nav__logo-icon'></i>
-                        <span class="nav__logo-name">Bedimcode</span>
-                    </a>
-
-                    <div class="nav__list">
-                        <a href="#" class="nav__link active">
-                        <i class='bx bx-grid-alt nav__icon' ></i>
-                            <span class="nav__name">Dashboard</span>
-                        </a>
-
-                        <a href="#" class="nav__link">
-                            <i class='bx bx-user nav__icon' ></i>
-                            <span class="nav__name">Users</span>
-                        </a>
-                        
-                        <a href="#" class="nav__link">
-                            <i class='bx bx-message-square-detail nav__icon' ></i>
-                            <span class="nav__name">Messages</span>
-                        </a>
-
-                        <a href="#" class="nav__link">
-                            <i class='bx bx-bookmark nav__icon' ></i>
-                            <span class="nav__name">Favorites</span>
-                        </a>
-
-                        <a href="#" class="nav__link">
-                            <i class='bx bx-folder nav__icon' ></i>
-                            <span class="nav__name">Data</span>
-                        </a>
-
-                        <a href="#" class="nav__link">
-                            <i class='bx bx-bar-chart-alt-2 nav__icon' ></i>
-                            <span class="nav__name">Analytics</span>
-                        </a>
-                    </div>
-                </div>
-
-                <a href="#" class="nav__link">
-                    <i class='bx bx-log-out nav__icon' ></i>
-                    <span class="nav__name">Log Out</span>
-                </a>
-            </nav>
-        </div>
-
-        <h1>Components</h1>
-        <!--===== MAIN JS =====-->
-        <script src="assets/js/main.js"></script>
-    </body>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">Chef Nan needs a bigger plate</h2><p class="rise">Chef Nan puts food on a plate until you say stop, and Chef Nan does not hear very well.</p><p class="rise">You said you were full. That was nice. Here are the beans.</p></div>
+  <div class="pic2 rise"><img src="img/fri.webp" alt="A red box of chips" width="455" height="546" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/pea.webp" alt="A bowl of peas" width="490" height="457" loading="lazy"></div>
+  <div><h2 class="rise">Can I have less?</h2><p class="rise">You can ask. We will take one pea away and look sad. Then we will bring it back with a friend.</p><p class="rise"><a class="btn" href="#menu">Three potatoes</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(27vw,432px)"><span style="--i:0">M</span><span style="--i:1">o</span><span style="--i:2">r</span><span style="--i:3">e</span><span style="--i:4">?</span></p><div class="wrap foot"><p>There is always space for one potato.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
+</body>
 </html>
